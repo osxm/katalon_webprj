@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div__chat-input-tool</name>
+   <tag></tag>
+   <elementGuidId>50211222-abc8-4640-859d-067563b950e6</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>div.chat-input-tool</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='chat-input-main']/div[4]/div/div[3]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;问点我去文心助手回答，已接入DeepSeek、文心4.5，深入思考提供更优质答案，快来试试吧～复杂问题文心助手回答更优质去问AI 百度一下&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>5f6134d1-d670-49ee-845c-b33494f2032a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>chat-input-tool</value>
+      <webElementGuid>b299432e-07c2-420c-9c33-83ff8e50c632</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>问点我去文心助手回答，已接入DeepSeek、文心4.5，深入思考提供更优质答案，快来试试吧～复杂问题文心助手回答更优质去问AI 百度一下 </value>
+      <webElementGuid>477b5618-6cfb-4ae4-a152-5cf60f4b319d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;chat-input-main&quot;)/div[@class=&quot;chat-input-wrapper chat-normal-wrapper&quot;]/div[@class=&quot;chat-input-container&quot;]/div[@class=&quot;chat-input-tool&quot;]</value>
+      <webElementGuid>2a861759-9d8d-4db2-9932-42b5bcbcf4f1</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='chat-input-main']/div[4]/div/div[3]</value>
+      <webElementGuid>1ca59e0d-2bcd-4361-8fce-f9131ad46095</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)=''])[1]/following::div[20]</value>
+      <webElementGuid>8dd846ed-b769-4f9a-b7f1-d95511250d6b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='牛年贺岁，登录设置新春皮肤！'])[1]/following::div[20]</value>
+      <webElementGuid>53885ef7-fd47-4307-8496-8bb84055681b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/div/div[3]</value>
+      <webElementGuid>5c7bf902-a816-4149-84b2-7abf1b47b6fe</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = '问点我去文心助手回答，已接入DeepSeek、文心4.5，深入思考提供更优质答案，快来试试吧～复杂问题文心助手回答更优质去问AI 百度一下 ' or . = '问点我去文心助手回答，已接入DeepSeek、文心4.5，深入思考提供更优质答案，快来试试吧～复杂问题文心助手回答更优质去问AI 百度一下 ')]</value>
+      <webElementGuid>bfbaaa4b-23c8-4453-8f4c-4122e087fb24</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
